@@ -1,0 +1,135 @@
+{
+  "sheet": "portal-roxo-animado",
+  "asset": "portal_roxo_animado",
+  "title": "Portal Roxo — Atlas de Animação (8 quadros)",
+  "file": "portal-roxo.webp",
+  "reference_size": {
+    "w": 2816,
+    "h": 1408
+  },
+  "grid": {
+    "cols": 4,
+    "rows": 2
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.82
+  },
+  "chroma": {
+    "type": "green_dominance",
+    "background": "#00FF00"
+  },
+  "animations": {
+    "vortex": {
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        {
+          "name": "portal_0",
+          "normalized": {
+            "x": 0,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_1",
+          "normalized": {
+            "x": 0.25,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_2",
+          "normalized": {
+            "x": 0.5,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_3",
+          "normalized": {
+            "x": 0.75,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_4",
+          "normalized": {
+            "x": 0,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_5",
+          "normalized": {
+            "x": 0.25,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_6",
+          "normalized": {
+            "x": 0.5,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        },
+        {
+          "name": "portal_7",
+          "normalized": {
+            "x": 0.75,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        }
+      ]
+    }
+  },
+  "transparent_cutout": true
+}
