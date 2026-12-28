@@ -1,0 +1,90 @@
+{
+  "staticScenery": true,
+  "animatedScenery": false,
+  "masterSize": {
+    "w": 3024,
+    "h": 5376
+  },
+  "hdSize": {
+    "w": 1512,
+    "h": 2688
+  },
+  "rows": 8,
+  "baseMap": "/assets/scenery/map-base-1080.webp",
+  "cover1080": "/assets/scenery/cover-1080.webp",
+  "cover2160": "/assets/scenery/cover-2160.webp",
+  "tiles": [
+    {
+      "index": 0,
+      "normY": 0,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-0.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-0.webp",
+      "bytes4k": 335968,
+      "bytesHd": 103424
+    },
+    {
+      "index": 1,
+      "normY": 0.125,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-1.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-1.webp",
+      "bytes4k": 399712,
+      "bytesHd": 121096
+    },
+    {
+      "index": 2,
+      "normY": 0.25,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-2.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-2.webp",
+      "bytes4k": 388174,
+      "bytesHd": 120604
+    },
+    {
+      "index": 3,
+      "normY": 0.375,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-3.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-3.webp",
+      "bytes4k": 429768,
+      "bytesHd": 133486
+    },
+    {
+      "index": 4,
+      "normY": 0.5,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-4.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-4.webp",
+      "bytes4k": 420202,
+      "bytesHd": 130448
+    },
+    {
+      "index": 5,
+      "normY": 0.625,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-5.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-5.webp",
+      "bytes4k": 430980,
+      "bytesHd": 135924
+    },
+    {
+      "index": 6,
+      "normY": 0.75,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-6.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-6.webp",
+      "bytes4k": 407898,
+      "bytesHd": 129598
+    },
+    {
+      "index": 7,
+      "normY": 0.875,
+      "normH": 0.125,
+      "webp4k": "/assets/scenery/map-4k-tile-7.webp",
+      "webpHd": "/assets/scenery/map-hd-tile-7.webp",
+      "bytes4k": 322768,
+      "bytesHd": 100064
+    }
+  ]
+}
