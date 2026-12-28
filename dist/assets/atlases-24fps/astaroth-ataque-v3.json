@@ -1,0 +1,587 @@
+{
+  "meta": {
+    "character": "Astaroth",
+    "animation": "ataque",
+    "sheet": "astaroth-ataque-sheet-transparente-arrumada-v3.png",
+    "sheetSizePx": {
+      "w": 6080,
+      "h": 620
+    },
+    "grid": {
+      "cols": 8,
+      "rows": 1
+    },
+    "cellPx": {
+      "w": 760,
+      "h": 620
+    },
+    "chromaKey": {
+      "background": "#00FF00",
+      "strategy": "green_dominance",
+      "softEdgeRange": [
+        45,
+        75
+      ],
+      "preserveCyanGlow": true
+    },
+    "note": "v3: só proporção — corpo encurtava no poder; personagem (sem o feixe) com escala vertical por quadro p/ silhueta consistente de 530px e pés alinhados (y=583); feixe/orbe sem escala, só transladado p/ acompanhar a mão. Asa v2, estética, poses, dinâmica, durações, eventos, célula 760px e âncora inalterados.",
+    "file": "astaroth-ataque-v3.webp",
+    "fps": 24,
+    "transparent_cutout": true
+  },
+  "frames": {
+    "ATTACK_01": {
+      "index": 0,
+      "col": 0,
+      "row": 0,
+      "normalized": {
+        "x": 0,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": -7,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 90,
+      "event": "charge_start",
+      "proportionCorrectionV3": {
+        "scaleY": 1.0095,
+        "silhouetteHeightBeforePx": 525,
+        "silhouetteHeightAfterPx": 531,
+        "feetBottomBeforePx": 579,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": 0
+      }
+    },
+    "ATTACK_02": {
+      "index": 1,
+      "col": 1,
+      "row": 0,
+      "normalized": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 760,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 322,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 90,
+      "event": "orb_ready",
+      "proportionCorrectionV3": {
+        "scaleY": 1.0537,
+        "silhouetteHeightBeforePx": 503,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 579,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -11
+      }
+    },
+    "ATTACK_03": {
+      "index": 2,
+      "col": 2,
+      "row": 0,
+      "normalized": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 1520,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 651,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 70,
+      "event": "cast_launch",
+      "proportionCorrectionV3": {
+        "scaleY": 1.0474,
+        "silhouetteHeightBeforePx": 506,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 580,
+        "feetBottomAfterPx": 581,
+        "beamShiftPx": -14
+      }
+    },
+    "ATTACK_04": {
+      "index": 3,
+      "col": 3,
+      "row": 0,
+      "normalized": {
+        "x": 0.375,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 2280,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 980,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 70,
+      "event": "beam_extend",
+      "proportionCorrectionV3": {
+        "scaleY": 1.0331,
+        "silhouetteHeightBeforePx": 513,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 580,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -9
+      }
+    },
+    "ATTACK_05": {
+      "index": 4,
+      "col": 4,
+      "row": 0,
+      "normalized": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 3040,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1309,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 70,
+      "event": null,
+      "proportionCorrectionV3": {
+        "scaleY": 1.0495,
+        "silhouetteHeightBeforePx": 505,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 579,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -15
+      }
+    },
+    "ATTACK_06": {
+      "index": 5,
+      "col": 5,
+      "row": 0,
+      "normalized": {
+        "x": 0.625,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 3800,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1637,
+        "y": 500,
+        "w": 760,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 80,
+      "event": null,
+      "proportionCorrectionV3": {
+        "scaleY": 1.0495,
+        "silhouetteHeightBeforePx": 505,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 579,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -15
+      }
+    },
+    "ATTACK_07": {
+      "index": 6,
+      "col": 6,
+      "row": 0,
+      "normalized": {
+        "x": 0.75,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 4560,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1967,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 100,
+      "event": "beam_peak_reach",
+      "proportionCorrectionV3": {
+        "scaleY": 0.9981,
+        "silhouetteHeightBeforePx": 531,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 588,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -5
+      }
+    },
+    "ATTACK_08": {
+      "index": 7,
+      "col": 7,
+      "row": 0,
+      "normalized": {
+        "x": 0.875,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 5320,
+        "y": 0,
+        "w": 760,
+        "h": 620
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 2296,
+        "y": 500,
+        "w": 640,
+        "h": 620
+      },
+      "pivot": {
+        "x": 0.27631578947368424,
+        "y": 0.98
+      },
+      "durationMs": 110,
+      "event": "dissipate",
+      "proportionCorrectionV3": {
+        "scaleY": 1.0057,
+        "silhouetteHeightBeforePx": 527,
+        "silhouetteHeightAfterPx": 530,
+        "feetBottomBeforePx": 589,
+        "feetBottomAfterPx": 582,
+        "beamShiftPx": -7
+      }
+    }
+  },
+  "animations": {
+    "ataque": {
+      "frames": [
+        "ATTACK_01",
+        "ATTACK_02",
+        "ATTACK_03",
+        "ATTACK_04",
+        "ATTACK_05",
+        "ATTACK_06",
+        "ATTACK_07",
+        "ATTACK_08"
+      ],
+      "frameDurationsMs": [
+        90,
+        90,
+        70,
+        70,
+        70,
+        80,
+        100,
+        110
+      ],
+      "totalDurationMs": 680,
+      "loop": false
+    }
+  },
+  "originalAtlas": {
+    "animations": {
+      "attack": {
+        "fps": 12,
+        "frames": [
+          {
+            "durationMs": 90,
+            "event": "charge_start",
+            "hitbox": null,
+            "key": "ATTACK_01"
+          },
+          {
+            "durationMs": 90,
+            "event": "orb_ready",
+            "hitbox": null,
+            "key": "ATTACK_02"
+          },
+          {
+            "durationMs": 70,
+            "event": "cast_launch",
+            "hitbox": {
+              "h": 55,
+              "w": 90,
+              "x": 65,
+              "y": -230
+            },
+            "key": "ATTACK_03"
+          },
+          {
+            "durationMs": 70,
+            "event": "beam_extend",
+            "hitbox": {
+              "h": 60,
+              "w": 170,
+              "x": 65,
+              "y": -235
+            },
+            "key": "ATTACK_04"
+          },
+          {
+            "durationMs": 70,
+            "event": null,
+            "hitbox": {
+              "h": 65,
+              "w": 240,
+              "x": 65,
+              "y": -235
+            },
+            "key": "ATTACK_05"
+          },
+          {
+            "durationMs": 80,
+            "event": null,
+            "hitbox": {
+              "h": 70,
+              "w": 310,
+              "x": 65,
+              "y": -240
+            },
+            "key": "ATTACK_06"
+          },
+          {
+            "durationMs": 100,
+            "event": "beam_peak_reach",
+            "hitbox": {
+              "h": 75,
+              "w": 380,
+              "x": 65,
+              "y": -240
+            },
+            "key": "ATTACK_07"
+          },
+          {
+            "durationMs": 110,
+            "event": "dissipate",
+            "hitbox": null,
+            "key": "ATTACK_08"
+          }
+        ],
+        "loop": false,
+        "totalDurationMs": 680
+      }
+    },
+    "frames": {
+      "ATTACK_01": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 30,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_02": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 265,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_03": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 500,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_04": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 735,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_05": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 970,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_06": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 1205,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_07": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 1440,
+          "y": 380
+        },
+        "sheet": "attack"
+      },
+      "ATTACK_08": {
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "frame": {
+          "h": 410,
+          "w": 230,
+          "x": 1675,
+          "y": 380
+        },
+        "sheet": "attack"
+      }
+    },
+    "meta": {
+      "character": "Astaroth",
+      "chromaKey": "#00FF00",
+      "note": "frame em coordenadas da referência 1920x1080; escalar por naturalWidth/1920 e naturalHeight/1080. Beam dos quadros 4-7 ultrapassa a largura do quadro — recorte largo ou hitbox do atlas.",
+      "realImageSize": {
+        "h": 1512,
+        "w": 2688
+      },
+      "referenceSize": {
+        "h": 1080,
+        "w": 1920
+      },
+      "sheets": {
+        "attack": {
+          "frameCount": 8,
+          "image": "astaroth-attack-sheet.jpg"
+        },
+        "walk": {
+          "frameCount": 8,
+          "image": "astaroth-walk-sheet.jpg"
+        }
+      },
+      "source": "Ars Goetia - Character Asset"
+    },
+    "stateMachine": {
+      "defaultState": "walk",
+      "transitions": [
+        {
+          "from": "walk",
+          "interruptible": true,
+          "to": "attack",
+          "trigger": "onAttackInput"
+        },
+        {
+          "from": "attack",
+          "interruptible": false,
+          "to": "walk",
+          "trigger": "onAnimationComplete"
+        }
+      ]
+    }
+  }
+}
