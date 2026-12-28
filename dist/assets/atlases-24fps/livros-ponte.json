@@ -1,0 +1,426 @@
+{
+  "sheet": "23-livros-ponte-animados",
+  "title": "Livro Flutuante da Ponte (23-livros-ponte-animados) — 8 quadros reais recortados a 24 FPS",
+  "source_original": "public/assets/aistudio/23-livros-ponte-animados_a5d7fb9d.jpg",
+  "file": "livros-ponte.webp",
+  "format": "png",
+  "transparent_cutout": true,
+  "reference_size": {
+    "w": 2816,
+    "h": 1408
+  },
+  "grid": {
+    "cols": 4,
+    "rows": 2,
+    "real_frames": 8,
+    "reading_order": "left_to_right_top_to_bottom"
+  },
+  "cell_size_px": {
+    "w": 704,
+    "h": 704
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "fps": 24,
+  "loop": true,
+  "total_duration_ms": 333,
+  "frames": [
+    {
+      "index": 0,
+      "name": "livro_ponte_01",
+      "col": 0,
+      "row": 0,
+      "individual_file": "23-livros-ponte-quadros/quadro-01.png",
+      "normalized": {
+        "x": 0,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 1,
+      "name": "livro_ponte_02",
+      "col": 1,
+      "row": 0,
+      "individual_file": "23-livros-ponte-quadros/quadro-02.png",
+      "normalized": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 704,
+        "y": 0,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 2,
+      "name": "livro_ponte_03",
+      "col": 2,
+      "row": 0,
+      "individual_file": "23-livros-ponte-quadros/quadro-03.png",
+      "normalized": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 1408,
+        "y": 0,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 3,
+      "name": "livro_ponte_04",
+      "col": 3,
+      "row": 0,
+      "individual_file": "23-livros-ponte-quadros/quadro-04.png",
+      "normalized": {
+        "x": 0.75,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 2112,
+        "y": 0,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 4,
+      "name": "livro_ponte_05",
+      "col": 0,
+      "row": 1,
+      "individual_file": "23-livros-ponte-quadros/quadro-05.png",
+      "normalized": {
+        "x": 0,
+        "y": 0.5,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 0,
+        "y": 704,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 5,
+      "name": "livro_ponte_06",
+      "col": 1,
+      "row": 1,
+      "individual_file": "23-livros-ponte-quadros/quadro-06.png",
+      "normalized": {
+        "x": 0.25,
+        "y": 0.5,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 704,
+        "y": 704,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 6,
+      "name": "livro_ponte_07",
+      "col": 2,
+      "row": 1,
+      "individual_file": "23-livros-ponte-quadros/quadro-07.png",
+      "normalized": {
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 1408,
+        "y": 704,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    },
+    {
+      "index": 7,
+      "name": "livro_ponte_08",
+      "col": 3,
+      "row": 1,
+      "individual_file": "23-livros-ponte-quadros/quadro-08.png",
+      "normalized": {
+        "x": 0.75,
+        "y": 0.5,
+        "w": 0.25,
+        "h": 0.5
+      },
+      "pixels": {
+        "x": 2112,
+        "y": 704,
+        "w": 704,
+        "h": 704
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration_ms": 41.67
+    }
+  ],
+  "animations": {
+    "book_platform_bob": {
+      "fps": 24,
+      "loop": true,
+      "real_frames": 8,
+      "reading_order": "left_to_right_top_to_bottom",
+      "total_duration_ms": 333,
+      "frames": [
+        {
+          "index": 0,
+          "name": "livro_ponte_01",
+          "col": 0,
+          "row": 0,
+          "individual_file": "23-livros-ponte-quadros/quadro-01.png",
+          "normalized": {
+            "x": 0,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 0,
+            "y": 0,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 1,
+          "name": "livro_ponte_02",
+          "col": 1,
+          "row": 0,
+          "individual_file": "23-livros-ponte-quadros/quadro-02.png",
+          "normalized": {
+            "x": 0.25,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 704,
+            "y": 0,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 2,
+          "name": "livro_ponte_03",
+          "col": 2,
+          "row": 0,
+          "individual_file": "23-livros-ponte-quadros/quadro-03.png",
+          "normalized": {
+            "x": 0.5,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 1408,
+            "y": 0,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 3,
+          "name": "livro_ponte_04",
+          "col": 3,
+          "row": 0,
+          "individual_file": "23-livros-ponte-quadros/quadro-04.png",
+          "normalized": {
+            "x": 0.75,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 2112,
+            "y": 0,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 4,
+          "name": "livro_ponte_05",
+          "col": 0,
+          "row": 1,
+          "individual_file": "23-livros-ponte-quadros/quadro-05.png",
+          "normalized": {
+            "x": 0,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 0,
+            "y": 704,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 5,
+          "name": "livro_ponte_06",
+          "col": 1,
+          "row": 1,
+          "individual_file": "23-livros-ponte-quadros/quadro-06.png",
+          "normalized": {
+            "x": 0.25,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 704,
+            "y": 704,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 6,
+          "name": "livro_ponte_07",
+          "col": 2,
+          "row": 1,
+          "individual_file": "23-livros-ponte-quadros/quadro-07.png",
+          "normalized": {
+            "x": 0.5,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 1408,
+            "y": 704,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        },
+        {
+          "index": 7,
+          "name": "livro_ponte_08",
+          "col": 3,
+          "row": 1,
+          "individual_file": "23-livros-ponte-quadros/quadro-08.png",
+          "normalized": {
+            "x": 0.75,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 2112,
+            "y": 704,
+            "w": 704,
+            "h": 704
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "duration_ms": 41.67
+        }
+      ]
+    }
+  }
+}

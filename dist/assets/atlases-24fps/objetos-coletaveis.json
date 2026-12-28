@@ -1,0 +1,142 @@
+{
+  "sheet": "objetos-coletaveis",
+  "asset": "objetos_coletaveis",
+  "title": "Objetos Coletáveis e Props — Atlas 3x3",
+  "file": "objetos-coletaveis.webp",
+  "reference_size": {
+    "w": 1536,
+    "h": 1536
+  },
+  "grid": {
+    "cols": 3,
+    "rows": 3
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.85
+  },
+  "chroma": {
+    "type": "green_dominance",
+    "background": "#00FF00"
+  },
+  "frames": [
+    {
+      "name": "page",
+      "normalized": {
+        "x": 0,
+        "y": 0,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      }
+    },
+    {
+      "name": "coin",
+      "normalized": {
+        "x": 0.333333,
+        "y": 0,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      }
+    },
+    {
+      "name": "chest_closed",
+      "normalized": {
+        "x": 0.666667,
+        "y": 0,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.88
+      }
+    },
+    {
+      "name": "chest_open",
+      "normalized": {
+        "x": 0,
+        "y": 0.333333,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.88
+      }
+    },
+    {
+      "name": "candle_single",
+      "normalized": {
+        "x": 0.333333,
+        "y": 0.333333,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9
+      }
+    },
+    {
+      "name": "candelabra",
+      "normalized": {
+        "x": 0.666667,
+        "y": 0.333333,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.92
+      }
+    },
+    {
+      "name": "floor_sigil",
+      "normalized": {
+        "x": 0,
+        "y": 0.666667,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "key",
+      "normalized": {
+        "x": 0.333333,
+        "y": 0.666667,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      }
+    },
+    {
+      "name": "bookmark",
+      "normalized": {
+        "x": 0.666667,
+        "y": 0.666667,
+        "w": 0.333333,
+        "h": 0.333333
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.85
+      }
+    }
+  ],
+  "transparent_cutout": true
+}

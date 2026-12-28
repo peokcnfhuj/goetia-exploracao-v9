@@ -1,0 +1,135 @@
+{
+  "sheet": "sigilos-brilhando-animados",
+  "asset": "sigilos_brilhando_animados",
+  "title": "Sigilos Brilhando — Atlas de Animação (8 quadros)",
+  "file": "sigilos-dourado-roxo.webp",
+  "reference_size": {
+    "w": 1536,
+    "h": 768
+  },
+  "grid": {
+    "cols": 4,
+    "rows": 2
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.55
+  },
+  "chroma": {
+    "type": "green_dominance",
+    "background": "#00FF00"
+  },
+  "animations": {
+    "glow": {
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        {
+          "name": "sigil_0",
+          "normalized": {
+            "x": 0,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_1",
+          "normalized": {
+            "x": 0.25,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_2",
+          "normalized": {
+            "x": 0.5,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_3",
+          "normalized": {
+            "x": 0.75,
+            "y": 0,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_4",
+          "normalized": {
+            "x": 0,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_5",
+          "normalized": {
+            "x": 0.25,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_6",
+          "normalized": {
+            "x": 0.5,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        },
+        {
+          "name": "sigil_7",
+          "normalized": {
+            "x": 0.75,
+            "y": 0.5,
+            "w": 0.25,
+            "h": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        }
+      ]
+    }
+  },
+  "transparent_cutout": true
+}
