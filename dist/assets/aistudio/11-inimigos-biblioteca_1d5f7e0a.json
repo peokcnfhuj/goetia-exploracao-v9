@@ -1,0 +1,208 @@
+{
+  "sheet": "inimigos-biblioteca",
+  "asset": "inimigos_biblioteca_infernal",
+  "title": "Inimigos da Biblioteca Infernal - Folha de Sprite Atlas (4 Inimigos)",
+  "file": "inimigos-biblioteca.png",
+  "reference_size": {
+    "w": 2048,
+    "h": 2048
+  },
+  "format": "png",
+  "aspect_ratio": "1:1",
+  "grid": {
+    "cols": 2,
+    "rows": 2
+  },
+  "frame_size": {
+    "w": 0.5,
+    "h": 0.5,
+    "w_px": 1024,
+    "h_px": 1024
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.9
+  },
+  "chroma": {
+    "type": "green_dominance",
+    "background": "#00FF00",
+    "tolerance": 0.35,
+    "preserve": [
+      "ciano",
+      "dourado",
+      "roxo"
+    ]
+  },
+  "movement": {
+    "stride_lock": false,
+    "distance_per_cycle_px": 0,
+    "suggested_speed_px_s": 120,
+    "flip_allowed": true
+  },
+  "hitbox": {
+    "normalized": {
+      "livro_vivo": {
+        "x": 0.15,
+        "y": 0.2,
+        "w": 0.7,
+        "h": 0.65
+      },
+      "corvo": {
+        "x": 0.2,
+        "y": 0.15,
+        "w": 0.65,
+        "h": 0.7
+      },
+      "gargula": {
+        "x": 0.15,
+        "y": 0.15,
+        "w": 0.7,
+        "h": 0.8
+      },
+      "cultista": {
+        "x": 0.3,
+        "y": 0.12,
+        "w": 0.45,
+        "h": 0.83
+      }
+    }
+  },
+  "animations": {
+    "idle_livro_vivo": {
+      "fps": 4,
+      "loop": true,
+      "total_duration_ms": 250,
+      "frames": [
+        {
+          "name": "idle_livro_vivo_0",
+          "col": 0,
+          "row": 0,
+          "normalized": {
+            "x": 0,
+            "y": 0,
+            "w": 0.5,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 0,
+            "y": 0,
+            "w": 1024,
+            "h": 1024
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "duration_ms": 250,
+          "event": "hover_pulse"
+        }
+      ]
+    },
+    "idle_corvo": {
+      "fps": 4,
+      "loop": true,
+      "total_duration_ms": 250,
+      "frames": [
+        {
+          "name": "idle_corvo_0",
+          "col": 1,
+          "row": 0,
+          "normalized": {
+            "x": 0.5,
+            "y": 0,
+            "w": 0.5,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 1024,
+            "y": 0,
+            "w": 1024,
+            "h": 1024
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "duration_ms": 250,
+          "event": "wing_glide"
+        }
+      ]
+    },
+    "idle_gargula": {
+      "fps": 4,
+      "loop": true,
+      "total_duration_ms": 250,
+      "frames": [
+        {
+          "name": "idle_gargula_0",
+          "col": 0,
+          "row": 1,
+          "normalized": {
+            "x": 0,
+            "y": 0.5,
+            "w": 0.5,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 0,
+            "y": 1024,
+            "w": 1024,
+            "h": 1024
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.95
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "duration_ms": 250,
+          "event": "breath_stone"
+        }
+      ]
+    },
+    "idle_cultista": {
+      "fps": 4,
+      "loop": true,
+      "total_duration_ms": 250,
+      "frames": [
+        {
+          "name": "idle_cultista_0",
+          "col": 1,
+          "row": 1,
+          "normalized": {
+            "x": 0.5,
+            "y": 0.5,
+            "w": 0.5,
+            "h": 0.5
+          },
+          "pixels": {
+            "x": 1024,
+            "y": 1024,
+            "w": 1024,
+            "h": 1024
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.95
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "duration_ms": 250,
+          "event": "staff_glow"
+        }
+      ]
+    }
+  }
+}
